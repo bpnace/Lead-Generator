@@ -1,0 +1,21 @@
+{
+  "name": "lead-generator",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Sanitized public case study for an AI-assisted lead research and scoring system.",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/validate-public-case-study.mjs",
+    "validate": "node scripts/validate-public-case-study.mjs"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "case-study",
+    "lead-generation",
+    "n8n",
+    "portfolio",
+    "sales-ops"
+  ],
+  "license": "SEE LICENSE IN LICENSE"
+}

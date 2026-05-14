@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+dist/
+coverage/
+workflows/
+!.github/workflows/
+!.github/workflows/ci.yml
+exports/
+executions/
+credentials/
+private/
+local/
